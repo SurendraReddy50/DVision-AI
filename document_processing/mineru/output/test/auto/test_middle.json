@@ -1,0 +1,2889 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9475,
+                    "bbox": [
+                        163,
+                        50,
+                        431,
+                        72
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                165,
+                                51,
+                                429,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        165,
+                                        51,
+                                        429,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "Hard Document Benchmark",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 1
+                },
+                {
+                    "score": 0.9006,
+                    "bbox": [
+                        40,
+                        87,
+                        548,
+                        123
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                88,
+                                546,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        88,
+                                        546,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "Technical Research Note: OCR, Equations, Complex Tables and Mixed",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                107,
+                                94,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        107,
+                                        94,
+                                        123
+                                    ],
+                                    "type": "text",
+                                    "content": "Layout",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9843,
+                    "bbox": [
+                        39,
+                        132,
+                        549,
+                        191
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                132,
+                                548,
+                                145
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        132,
+                                        548,
+                                        145
+                                    ],
+                                    "type": "text",
+                                    "content": "This document is intentionally difficult. It combines a scanned-style image page, dense multi-column content,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                149,
+                                525,
+                                159
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        149,
+                                        525,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "nested tables, mathematical notation rendered as text, a diagram-like figure, footnotes, and inconsistent",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                164,
+                                540,
+                                174
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        164,
+                                        540,
+                                        174
+                                    ],
+                                    "type": "text",
+                                    "content": "visual hierarchy. The benchmark is intended to expose differences in OCR, layout detection, reading order,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                180,
+                                157,
+                                188
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        180,
+                                        157,
+                                        188
+                                    ],
+                                    "type": "text",
+                                    "content": "and table reconstruction.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9616,
+                    "bbox": [
+                        41,
+                        201,
+                        202,
+                        218
+                    ],
+                    "index": 4,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                201,
+                                200,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        201,
+                                        200,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "1. Experimental Setup",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9835,
+                    "bbox": [
+                        40,
+                        227,
+                        552,
+                        271
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                229,
+                                550,
+                                239
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        229,
+                                        550,
+                                        239
+                                    ],
+                                    "type": "text",
+                                    "content": "The experiment compares two document-processing pipelines. Each pipeline receives the same PDF without",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                244,
+                                523,
+                                254
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        244,
+                                        523,
+                                        254
+                                    ],
+                                    "type": "text",
+                                    "content": "manually supplied layout hints. The extracted result is evaluated for text fidelity, structure, ordering, and",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                258,
+                                218,
+                                268
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        258,
+                                        218,
+                                        268
+                                    ],
+                                    "type": "text",
+                                    "content": "preservation of numerical information.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9455,
+                    "bbox": [
+                        41,
+                        279,
+                        125,
+                        294
+                    ],
+                    "index": 6,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                280,
+                                124,
+                                293
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        280,
+                                        124,
+                                        293
+                                    ],
+                                    "type": "text",
+                                    "content": "Equation Test",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9417,
+                    "bbox": [
+                        267,
+                        301,
+                        327,
+                        318
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                267,
+                                301,
+                                327,
+                                318
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        267,
+                                        301,
+                                        327,
+                                        318
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\mathsf { E } = \\mathsf { m c } ^ { 2 }",
+                                    "image_path": "a6546150ade024cb8a79a7abd5fa2152b3727675b40071c4d244d301b94c4913.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9479,
+                    "bbox": [
+                        40,
+                        322,
+                        377,
+                        336
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                322,
+                                377,
+                                336
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        324,
+                                        279,
+                                        334
+                                    ],
+                                    "type": "text",
+                                    "content": "A second expression is included as plain PDF text:",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        281,
+                                        322,
+                                        362,
+                                        335
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathsf { f } ( \\mathsf { x } ) = \\mathsf { j } \\varXi \\equiv \\mathsf { f } ( - \\mathsf { f } ^ { 2 } )",
+                                    "score": 0.6494
+                                },
+                                {
+                                    "bbox": [
+                                        362,
+                                        322,
+                                        377,
+                                        336
+                                    ],
+                                    "type": "text",
+                                    "content": "dt.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5827,
+                    "bbox": [
+                        41,
+                        344,
+                        226,
+                        358
+                    ],
+                    "index": 9,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                346,
+                                224,
+                                358
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        346,
+                                        224,
+                                        358
+                                    ],
+                                    "type": "text",
+                                    "content": "2. Nested/Structured Table Test",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        132,
+                        361,
+                        461,
+                        477
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9891,
+                            "bbox": [
+                                132,
+                                361,
+                                461,
+                                477
+                            ],
+                            "index": 10,
+                            "type": "table_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        132,
+                                        361,
+                                        461,
+                                        477
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                132,
+                                                361,
+                                                461,
+                                                477
+                                            ],
+                                            "type": "table",
+                                            "html": "<table><tr><td rowspan=1 colspan=1>Group</td><td rowspan=1 colspan=1>Metric</td><td rowspan=1 colspan=1>2025</td><td rowspan=1 colspan=1>2026</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.941</td><td rowspan=1 colspan=1>0.963</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.918</td><td rowspan=1 colspan=1>0.952</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.887</td><td rowspan=1 colspan=1>0.921</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.902</td><td rowspan=1 colspan=1>0.934</td></tr></table>",
+                                            "image_path": "8ca129f23f2b7ac40f7710b8e0de65057d0f480267414f6f56d9c4158784cb59.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "score": 0.9891
+                },
+                {
+                    "score": 0.9617,
+                    "bbox": [
+                        41,
+                        496,
+                        242,
+                        513
+                    ],
+                    "index": 11,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                497,
+                                241,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        497,
+                                        241,
+                                        512
+                                    ],
+                                    "type": "text",
+                                    "content": "3. Dense Technical Content",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9873,
+                    "bbox": [
+                        39,
+                        522,
+                        550,
+                        596
+                    ],
+                    "index": 12,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                523,
+                                547,
+                                533
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        523,
+                                        547,
+                                        533
+                                    ],
+                                    "type": "text",
+                                    "content": "When a parser processes technical literature, small structural mistakes can become large semantic errors. A",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                539,
+                                547,
+                                549
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        539,
+                                        547,
+                                        549
+                                    ],
+                                    "type": "text",
+                                    "content": "value such as 0.963 must not become 0963, a superscript in an equation should not be silently dropped, and",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                554,
+                                519,
+                                564
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        554,
+                                        519,
+                                        564
+                                    ],
+                                    "type": "text",
+                                    "content": "a footnote should not be inserted into the middle of a sentence. Column-aware reading order is equally",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                569,
+                                538,
+                                579
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        569,
+                                        538,
+                                        579
+                                    ],
+                                    "type": "text",
+                                    "content": "important because a two-column paper normally reads down the left column before continuing at the top of",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                584,
+                                120,
+                                594
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        584,
+                                        120,
+                                        594
+                                    ],
+                                    "type": "text",
+                                    "content": "the right column.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9372,
+                    "bbox": [
+                        67,
+                        607,
+                        123,
+                        620
+                    ],
+                    "index": 13,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                607,
+                                121,
+                                621
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        607,
+                                        121,
+                                        621
+                                    ],
+                                    "type": "text",
+                                    "content": "Column A",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9825,
+                    "bbox": [
+                        66,
+                        622,
+                        285,
+                        696
+                    ],
+                    "index": 14,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                70,
+                                624,
+                                275,
+                                634
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        624,
+                                        275,
+                                        634
+                                    ],
+                                    "type": "text",
+                                    "content": "The first analytical path examines extraction",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                639,
+                                249,
+                                649
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        639,
+                                        249,
+                                        649
+                                    ],
+                                    "type": "text",
+                                    "content": "quality. Token-level errors are counted",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                654,
+                                282,
+                                664
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        654,
+                                        282,
+                                        664
+                                    ],
+                                    "type": "text",
+                                    "content": "separately from structural errors. A paragraph",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                668,
+                                282,
+                                680
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        668,
+                                        282,
+                                        680
+                                    ],
+                                    "type": "text",
+                                    "content": "containing a misplaced heading is structurally",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                684,
+                                249,
+                                694
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        684,
+                                        249,
+                                        694
+                                    ],
+                                    "type": "text",
+                                    "content": "incorrect even if every word is present.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9404,
+                    "bbox": [
+                        302,
+                        607,
+                        356,
+                        620
+                    ],
+                    "index": 15,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                304,
+                                609,
+                                353,
+                                619
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        609,
+                                        353,
+                                        619
+                                    ],
+                                    "type": "text",
+                                    "content": "Column B",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9803,
+                    "bbox": [
+                        301,
+                        622,
+                        527,
+                        682
+                    ],
+                    "index": 16,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                304,
+                                623,
+                                507,
+                                633
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        623,
+                                        507,
+                                        633
+                                    ],
+                                    "type": "text",
+                                    "content": "The second analytical path examines visual",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                304,
+                                639,
+                                473,
+                                649
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        639,
+                                        473,
+                                        649
+                                    ],
+                                    "type": "text",
+                                    "content": "relationships. Figures should remain",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                304,
+                                654,
+                                524,
+                                664
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        654,
+                                        524,
+                                        664
+                                    ],
+                                    "type": "text",
+                                    "content": "associated with captions, and table cells should",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                303,
+                                668,
+                                465,
+                                679
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        303,
+                                        668,
+                                        465,
+                                        679
+                                    ],
+                                    "type": "text",
+                                    "content": "retain row and column boundaries.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9628,
+                    "bbox": [
+                        41,
+                        719,
+                        211,
+                        737
+                    ],
+                    "index": 17,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                719,
+                                210,
+                                738
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        719,
+                                        210,
+                                        738
+                                    ],
+                                    "type": "text",
+                                    "content": "4. OCR Challenge Page",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9833,
+                    "bbox": [
+                        40,
+                        745,
+                        546,
+                        789
+                    ],
+                    "index": 18,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                746,
+                                533,
+                                757
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        746,
+                                        533,
+                                        757
+                                    ],
+                                    "type": "text",
+                                    "content": "The following paragraph intentionally uses characters that are often confused by OCR: O/0, I/1/l, S/5, B/8,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                762,
+                                543,
+                                772
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        762,
+                                        543,
+                                        772
+                                    ],
+                                    "type": "text",
+                                    "content": "and rn/m. Test whether the extracted text preserves them correctly: Model O1 uses batch B08; sample ID is",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                776,
+                                261,
+                                786
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        776,
+                                        261,
+                                        786
+                                    ],
+                                    "type": "text",
+                                    "content": "10l5; reference code is S5O0; sequence rn-01.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.9373,
+                    "bbox": [
+                        42,
+                        808,
+                        148,
+                        820
+                    ],
+                    "index": 19,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                810,
+                                147,
+                                819
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        810,
+                                        147,
+                                        819
+                                    ],
+                                    "type": "text",
+                                    "content": "MinerU / Docling Benchmark",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9304,
+                    "bbox": [
+                        523,
+                        809,
+                        551,
+                        820
+                    ],
+                    "index": 20,
+                    "type": "page_number",
+                    "lines": [
+                        {
+                            "bbox": [
+                                523,
+                                808,
+                                550,
+                                821
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        523,
+                                        808,
+                                        550,
+                                        821
+                                    ],
+                                    "type": "text",
+                                    "content": "Page 1",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9475,
+                    "bbox": [
+                        163,
+                        50,
+                        431,
+                        72
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                165,
+                                51,
+                                429,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        165,
+                                        51,
+                                        429,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "Hard Document Benchmark",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 1
+                },
+                {
+                    "score": 0.9006,
+                    "bbox": [
+                        40,
+                        87,
+                        548,
+                        123
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                88,
+                                546,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        88,
+                                        546,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "Technical Research Note: OCR, Equations, Complex Tables and Mixed",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                107,
+                                94,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        107,
+                                        94,
+                                        123
+                                    ],
+                                    "type": "text",
+                                    "content": "Layout",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9843,
+                    "bbox": [
+                        39,
+                        132,
+                        549,
+                        191
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                132,
+                                548,
+                                145
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        132,
+                                        548,
+                                        145
+                                    ],
+                                    "type": "text",
+                                    "content": "This document is intentionally difficult. It combines a scanned-style image page, dense multi-column content,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                149,
+                                525,
+                                159
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        149,
+                                        525,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "nested tables, mathematical notation rendered as text, a diagram-like figure, footnotes, and inconsistent",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                164,
+                                540,
+                                174
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        164,
+                                        540,
+                                        174
+                                    ],
+                                    "type": "text",
+                                    "content": "visual hierarchy. The benchmark is intended to expose differences in OCR, layout detection, reading order,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                180,
+                                157,
+                                188
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        180,
+                                        157,
+                                        188
+                                    ],
+                                    "type": "text",
+                                    "content": "and table reconstruction.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        42,
+                        132,
+                        548,
+                        188
+                    ]
+                },
+                {
+                    "score": 0.9616,
+                    "bbox": [
+                        41,
+                        201,
+                        202,
+                        218
+                    ],
+                    "index": 4,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                201,
+                                200,
+                                218
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        201,
+                                        200,
+                                        218
+                                    ],
+                                    "type": "text",
+                                    "content": "1. Experimental Setup",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9835,
+                    "bbox": [
+                        40,
+                        227,
+                        552,
+                        271
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                229,
+                                550,
+                                239
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        229,
+                                        550,
+                                        239
+                                    ],
+                                    "type": "text",
+                                    "content": "The experiment compares two document-processing pipelines. Each pipeline receives the same PDF without",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                244,
+                                523,
+                                254
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        244,
+                                        523,
+                                        254
+                                    ],
+                                    "type": "text",
+                                    "content": "manually supplied layout hints. The extracted result is evaluated for text fidelity, structure, ordering, and",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                258,
+                                218,
+                                268
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        258,
+                                        218,
+                                        268
+                                    ],
+                                    "type": "text",
+                                    "content": "preservation of numerical information.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        42,
+                        229,
+                        550,
+                        268
+                    ]
+                },
+                {
+                    "score": 0.9455,
+                    "bbox": [
+                        41,
+                        279,
+                        125,
+                        294
+                    ],
+                    "index": 6,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                280,
+                                124,
+                                293
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        280,
+                                        124,
+                                        293
+                                    ],
+                                    "type": "text",
+                                    "content": "Equation Test",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9417,
+                    "bbox": [
+                        267,
+                        301,
+                        327,
+                        318
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                267,
+                                301,
+                                327,
+                                318
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        267,
+                                        301,
+                                        327,
+                                        318
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\mathsf { E } = \\mathsf { m c } ^ { 2 }",
+                                    "image_path": "a6546150ade024cb8a79a7abd5fa2152b3727675b40071c4d244d301b94c4913.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9479,
+                    "bbox": [
+                        40,
+                        322,
+                        377,
+                        336
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                322,
+                                377,
+                                336
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        324,
+                                        279,
+                                        334
+                                    ],
+                                    "type": "text",
+                                    "content": "A second expression is included as plain PDF text:",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        281,
+                                        322,
+                                        362,
+                                        335
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathsf { f } ( \\mathsf { x } ) = \\mathsf { j } \\varXi \\equiv \\mathsf { f } ( - \\mathsf { f } ^ { 2 } )",
+                                    "score": 0.6494
+                                },
+                                {
+                                    "bbox": [
+                                        362,
+                                        322,
+                                        377,
+                                        336
+                                    ],
+                                    "type": "text",
+                                    "content": "dt.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        43,
+                        322,
+                        377,
+                        336
+                    ]
+                },
+                {
+                    "score": 0.5827,
+                    "bbox": [
+                        41,
+                        344,
+                        226,
+                        358
+                    ],
+                    "index": 9,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                346,
+                                224,
+                                358
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        346,
+                                        224,
+                                        358
+                                    ],
+                                    "type": "text",
+                                    "content": "2. Nested/Structured Table Test",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "table",
+                    "bbox": [
+                        132,
+                        361,
+                        461,
+                        477
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9891,
+                            "bbox": [
+                                132,
+                                361,
+                                461,
+                                477
+                            ],
+                            "index": 10,
+                            "type": "table_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        132,
+                                        361,
+                                        461,
+                                        477
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                132,
+                                                361,
+                                                461,
+                                                477
+                                            ],
+                                            "type": "table",
+                                            "html": "<table><tr><td rowspan=1 colspan=1>Group</td><td rowspan=1 colspan=1>Metric</td><td rowspan=1 colspan=1>2025</td><td rowspan=1 colspan=1>2026</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.941</td><td rowspan=1 colspan=1>0.963</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.918</td><td rowspan=1 colspan=1>0.952</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.887</td><td rowspan=1 colspan=1>0.921</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.902</td><td rowspan=1 colspan=1>0.934</td></tr></table>",
+                                            "image_path": "8ca129f23f2b7ac40f7710b8e0de65057d0f480267414f6f56d9c4158784cb59.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "score": 0.9891
+                },
+                {
+                    "score": 0.9617,
+                    "bbox": [
+                        41,
+                        496,
+                        242,
+                        513
+                    ],
+                    "index": 11,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                497,
+                                241,
+                                512
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        497,
+                                        241,
+                                        512
+                                    ],
+                                    "type": "text",
+                                    "content": "3. Dense Technical Content",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9873,
+                    "bbox": [
+                        39,
+                        522,
+                        550,
+                        596
+                    ],
+                    "index": 12,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                523,
+                                547,
+                                533
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        523,
+                                        547,
+                                        533
+                                    ],
+                                    "type": "text",
+                                    "content": "When a parser processes technical literature, small structural mistakes can become large semantic errors. A",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                539,
+                                547,
+                                549
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        539,
+                                        547,
+                                        549
+                                    ],
+                                    "type": "text",
+                                    "content": "value such as 0.963 must not become 0963, a superscript in an equation should not be silently dropped, and",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                554,
+                                519,
+                                564
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        554,
+                                        519,
+                                        564
+                                    ],
+                                    "type": "text",
+                                    "content": "a footnote should not be inserted into the middle of a sentence. Column-aware reading order is equally",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                569,
+                                538,
+                                579
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        569,
+                                        538,
+                                        579
+                                    ],
+                                    "type": "text",
+                                    "content": "important because a two-column paper normally reads down the left column before continuing at the top of",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                42,
+                                584,
+                                120,
+                                594
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        584,
+                                        120,
+                                        594
+                                    ],
+                                    "type": "text",
+                                    "content": "the right column.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        42,
+                        523,
+                        547,
+                        594
+                    ]
+                },
+                {
+                    "score": 0.9372,
+                    "bbox": [
+                        67,
+                        607,
+                        123,
+                        620
+                    ],
+                    "index": 13,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                607,
+                                121,
+                                621
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        607,
+                                        121,
+                                        621
+                                    ],
+                                    "type": "text",
+                                    "content": "Column A",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9825,
+                    "bbox": [
+                        66,
+                        622,
+                        285,
+                        696
+                    ],
+                    "index": 14,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                70,
+                                624,
+                                275,
+                                634
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        624,
+                                        275,
+                                        634
+                                    ],
+                                    "type": "text",
+                                    "content": "The first analytical path examines extraction",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                639,
+                                249,
+                                649
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        639,
+                                        249,
+                                        649
+                                    ],
+                                    "type": "text",
+                                    "content": "quality. Token-level errors are counted",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                654,
+                                282,
+                                664
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        654,
+                                        282,
+                                        664
+                                    ],
+                                    "type": "text",
+                                    "content": "separately from structural errors. A paragraph",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                668,
+                                282,
+                                680
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        668,
+                                        282,
+                                        680
+                                    ],
+                                    "type": "text",
+                                    "content": "containing a misplaced heading is structurally",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                684,
+                                249,
+                                694
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        684,
+                                        249,
+                                        694
+                                    ],
+                                    "type": "text",
+                                    "content": "incorrect even if every word is present.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        69,
+                        624,
+                        282,
+                        694
+                    ]
+                },
+                {
+                    "score": 0.9404,
+                    "bbox": [
+                        302,
+                        607,
+                        356,
+                        620
+                    ],
+                    "index": 15,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                304,
+                                609,
+                                353,
+                                619
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        609,
+                                        353,
+                                        619
+                                    ],
+                                    "type": "text",
+                                    "content": "Column B",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9803,
+                    "bbox": [
+                        301,
+                        622,
+                        527,
+                        682
+                    ],
+                    "index": 16,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                304,
+                                623,
+                                507,
+                                633
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        623,
+                                        507,
+                                        633
+                                    ],
+                                    "type": "text",
+                                    "content": "The second analytical path examines visual",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                304,
+                                639,
+                                473,
+                                649
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        639,
+                                        473,
+                                        649
+                                    ],
+                                    "type": "text",
+                                    "content": "relationships. Figures should remain",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                304,
+                                654,
+                                524,
+                                664
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        304,
+                                        654,
+                                        524,
+                                        664
+                                    ],
+                                    "type": "text",
+                                    "content": "associated with captions, and table cells should",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                303,
+                                668,
+                                465,
+                                679
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        303,
+                                        668,
+                                        465,
+                                        679
+                                    ],
+                                    "type": "text",
+                                    "content": "retain row and column boundaries.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        303,
+                        623,
+                        524,
+                        679
+                    ]
+                },
+                {
+                    "score": 0.9628,
+                    "bbox": [
+                        41,
+                        719,
+                        211,
+                        737
+                    ],
+                    "index": 17,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                719,
+                                210,
+                                738
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        719,
+                                        210,
+                                        738
+                                    ],
+                                    "type": "text",
+                                    "content": "4. OCR Challenge Page",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9833,
+                    "bbox": [
+                        40,
+                        745,
+                        546,
+                        789
+                    ],
+                    "index": 18,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                746,
+                                533,
+                                757
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        746,
+                                        533,
+                                        757
+                                    ],
+                                    "type": "text",
+                                    "content": "The following paragraph intentionally uses characters that are often confused by OCR: O/0, I/1/l, S/5, B/8,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                762,
+                                543,
+                                772
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        762,
+                                        543,
+                                        772
+                                    ],
+                                    "type": "text",
+                                    "content": "and rn/m. Test whether the extracted text preserves them correctly: Model O1 uses batch B08; sample ID is",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                44,
+                                776,
+                                261,
+                                786
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        776,
+                                        261,
+                                        786
+                                    ],
+                                    "type": "text",
+                                    "content": "10l5; reference code is S5O0; sequence rn-01.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        43,
+                        746,
+                        543,
+                        786
+                    ]
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.886,
+                    "bbox": [
+                        41,
+                        48,
+                        406,
+                        59
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                49,
+                                403,
+                                58
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        49,
+                                        403,
+                                        58
+                                    ],
+                                    "type": "text",
+                                    "content": "Footnote 1: This note is intentionally short but should remain separate from the main paragraph.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 1,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.9321,
+                    "bbox": [
+                        43,
+                        809,
+                        147,
+                        819
+                    ],
+                    "index": 2,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                810,
+                                147,
+                                819
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        810,
+                                        147,
+                                        819
+                                    ],
+                                    "type": "text",
+                                    "content": "MinerU / Docling Benchmark",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9185,
+                    "bbox": [
+                        523,
+                        809,
+                        551,
+                        819
+                    ],
+                    "index": 3,
+                    "type": "page_number",
+                    "lines": [
+                        {
+                            "bbox": [
+                                523,
+                                808,
+                                551,
+                                821
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        523,
+                                        808,
+                                        551,
+                                        821
+                                    ],
+                                    "type": "text",
+                                    "content": "Page 2",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.886,
+                    "bbox": [
+                        41,
+                        48,
+                        406,
+                        59
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                49,
+                                403,
+                                58
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        49,
+                                        403,
+                                        58
+                                    ],
+                                    "type": "text",
+                                    "content": "Footnote 1: This note is intentionally short but should remain separate from the main paragraph.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        43,
+                        49,
+                        403,
+                        58
+                    ]
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9623,
+                    "bbox": [
+                        41,
+                        49,
+                        249,
+                        66
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                50,
+                                247,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        50,
+                                        247,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "5. Final Evaluation Checklist",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9813,
+                    "bbox": [
+                        40,
+                        75,
+                        544,
+                        119
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                74,
+                                494,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        74,
+                                        494,
+                                        88
+                                    ],
+                                    "type": "text",
+                                    "content": "Check the extracted output for: (a) complete text, (b) correct reading order, (c) table structure, (d)",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                91,
+                                541,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        91,
+                                        541,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "figure/caption association, (e) equations and special characters, (f) OCR accuracy, (g) headers and footers,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                106,
+                                160,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        106,
+                                        160,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "and (h) page boundaries.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9511,
+                    "bbox": [
+                        41,
+                        127,
+                        190,
+                        142
+                    ],
+                    "index": 3,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                129,
+                                187,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        129,
+                                        187,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "Expected difficulty: HIGH",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9734,
+                    "bbox": [
+                        40,
+                        147,
+                        527,
+                        177
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                150,
+                                524,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        150,
+                                        524,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "A strong result should preserve both the information and enough structure to support downstream RAG,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                164,
+                                309,
+                                175
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        164,
+                                        309,
+                                        175
+                                    ],
+                                    "type": "text",
+                                    "content": "search, summarization, and question answering systems.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 2,
+            "page_size": [
+                595,
+                841
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.9352,
+                    "bbox": [
+                        43,
+                        808,
+                        147,
+                        819
+                    ],
+                    "index": 5,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                810,
+                                147,
+                                819
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        810,
+                                        147,
+                                        819
+                                    ],
+                                    "type": "text",
+                                    "content": "MinerU / Docling Benchmark",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9312,
+                    "bbox": [
+                        523,
+                        809,
+                        551,
+                        820
+                    ],
+                    "index": 6,
+                    "type": "page_number",
+                    "lines": [
+                        {
+                            "bbox": [
+                                523,
+                                809,
+                                551,
+                                821
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        523,
+                                        809,
+                                        551,
+                                        821
+                                    ],
+                                    "type": "text",
+                                    "content": "Page 3",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9623,
+                    "bbox": [
+                        41,
+                        49,
+                        249,
+                        66
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                50,
+                                247,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        50,
+                                        247,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "5. Final Evaluation Checklist",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9813,
+                    "bbox": [
+                        40,
+                        75,
+                        544,
+                        119
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                74,
+                                494,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        74,
+                                        494,
+                                        88
+                                    ],
+                                    "type": "text",
+                                    "content": "Check the extracted output for: (a) complete text, (b) correct reading order, (c) table structure, (d)",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                91,
+                                541,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        91,
+                                        541,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "figure/caption association, (e) equations and special characters, (f) OCR accuracy, (g) headers and footers,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                106,
+                                160,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        106,
+                                        160,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "and (h) page boundaries.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        42,
+                        74,
+                        541,
+                        117
+                    ]
+                },
+                {
+                    "score": 0.9511,
+                    "bbox": [
+                        41,
+                        127,
+                        190,
+                        142
+                    ],
+                    "index": 3,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                129,
+                                187,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        129,
+                                        187,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "Expected difficulty: HIGH",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9734,
+                    "bbox": [
+                        40,
+                        147,
+                        527,
+                        177
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                150,
+                                524,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        150,
+                                        524,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "A strong result should preserve both the information and enough structure to support downstream RAG,",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                43,
+                                164,
+                                309,
+                                175
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        164,
+                                        309,
+                                        175
+                                    ],
+                                    "type": "text",
+                                    "content": "search, summarization, and question answering systems.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        43,
+                        150,
+                        524,
+                        175
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,337 @@
+[
+    {
+        "type": "text",
+        "text": "Hard Document Benchmark",
+        "text_level": 1,
+        "bbox": [
+            273,
+            59,
+            724,
+            85
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Technical Research Note: OCR, Equations, Complex Tables and Mixed Layout",
+        "text_level": 2,
+        "bbox": [
+            67,
+            103,
+            921,
+            146
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "This document is intentionally difficult. It combines a scanned-style image page, dense multi-column content, nested tables, mathematical notation rendered as text, a diagram-like figure, footnotes, and inconsistent visual hierarchy. The benchmark is intended to expose differences in OCR, layout detection, reading order, and table reconstruction.",
+        "bbox": [
+            65,
+            156,
+            922,
+            227
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. Experimental Setup",
+        "text_level": 2,
+        "bbox": [
+            68,
+            239,
+            339,
+            259
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The experiment compares two document-processing pipelines. Each pipeline receives the same PDF without manually supplied layout hints. The extracted result is evaluated for text fidelity, structure, ordering, and preservation of numerical information.",
+        "bbox": [
+            67,
+            269,
+            927,
+            322
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Equation Test",
+        "text_level": 2,
+        "bbox": [
+            68,
+            331,
+            210,
+            349
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a6546150ade024cb8a79a7abd5fa2152b3727675b40071c4d244d301b94c4913.jpg",
+        "text": "$$\n\\mathsf { E } = \\mathsf { m c } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            357,
+            549,
+            378
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A second expression is included as plain PDF text: $\\mathsf { f } ( \\mathsf { x } ) = \\mathsf { j } \\varXi \\equiv \\mathsf { f } ( - \\mathsf { f } ^ { 2 } )$ dt.",
+        "bbox": [
+            67,
+            382,
+            633,
+            399
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. Nested/Structured Table Test",
+        "text_level": 2,
+        "bbox": [
+            68,
+            409,
+            379,
+            425
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/8ca129f23f2b7ac40f7710b8e0de65057d0f480267414f6f56d9c4158784cb59.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>Group</td><td rowspan=1 colspan=1>Metric</td><td rowspan=1 colspan=1>2025</td><td rowspan=1 colspan=1>2026</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.941</td><td rowspan=1 colspan=1>0.963</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.918</td><td rowspan=1 colspan=1>0.952</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Precision</td><td rowspan=1 colspan=1>0.887</td><td rowspan=1 colspan=1>0.921</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>Recall</td><td rowspan=1 colspan=1>0.902</td><td rowspan=1 colspan=1>0.934</td></tr></table>",
+        "bbox": [
+            221,
+            429,
+            774,
+            567
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. Dense Technical Content",
+        "text_level": 2,
+        "bbox": [
+            68,
+            589,
+            406,
+            609
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "When a parser processes technical literature, small structural mistakes can become large semantic errors. A value such as 0.963 must not become 0963, a superscript in an equation should not be silently dropped, and a footnote should not be inserted into the middle of a sentence. Column-aware reading order is equally important because a two-column paper normally reads down the left column before continuing at the top of the right column.",
+        "bbox": [
+            65,
+            620,
+            924,
+            708
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Column A",
+        "text_level": 2,
+        "bbox": [
+            112,
+            721,
+            206,
+            737
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The first analytical path examines extraction quality. Token-level errors are counted separately from structural errors. A paragraph containing a misplaced heading is structurally incorrect even if every word is present.",
+        "bbox": [
+            110,
+            739,
+            478,
+            827
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Column B",
+        "text_level": 2,
+        "bbox": [
+            507,
+            721,
+            598,
+            737
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The second analytical path examines visual relationships. Figures should remain associated with captions, and table cells should retain row and column boundaries.",
+        "bbox": [
+            505,
+            739,
+            885,
+            810
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4. OCR Challenge Page",
+        "text_level": 2,
+        "bbox": [
+            68,
+            854,
+            354,
+            876
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The following paragraph intentionally uses characters that are often confused by OCR: O/0, I/1/l, S/5, B/8, and rn/m. Test whether the extracted text preserves them correctly: Model O1 uses batch B08; sample ID is 10l5; reference code is S5O0; sequence rn-01.",
+        "bbox": [
+            67,
+            885,
+            917,
+            938
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "MinerU / Docling Benchmark",
+        "bbox": [
+            70,
+            960,
+            248,
+            975
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "Page 1",
+        "bbox": [
+            878,
+            961,
+            926,
+            975
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Footnote 1: This note is intentionally short but should remain separate from the main paragraph.",
+        "bbox": [
+            68,
+            57,
+            682,
+            70
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "MinerU / Docling Benchmark",
+        "bbox": [
+            72,
+            961,
+            247,
+            973
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "Page 2",
+        "bbox": [
+            878,
+            961,
+            926,
+            973
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5. Final Evaluation Checklist",
+        "text_level": 2,
+        "bbox": [
+            68,
+            58,
+            418,
+            78
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Check the extracted output for: (a) complete text, (b) correct reading order, (c) table structure, (d) figure/caption association, (e) equations and special characters, (f) OCR accuracy, (g) headers and footers, and (h) page boundaries.",
+        "bbox": [
+            67,
+            89,
+            914,
+            141
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "Expected difficulty: HIGH",
+        "text_level": 2,
+        "bbox": [
+            68,
+            151,
+            319,
+            168
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A strong result should preserve both the information and enough structure to support downstream RAG, search, summarization, and question answering systems.",
+        "bbox": [
+            67,
+            174,
+            885,
+            210
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "MinerU / Docling Benchmark",
+        "bbox": [
+            72,
+            960,
+            247,
+            973
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "Page 3",
+        "bbox": [
+            878,
+            961,
+            926,
+            975
+        ],
+        "page_idx": 2
+    }
+]
